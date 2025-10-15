@@ -1,0 +1,142 @@
+.tabSwitch {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.tabSwitch button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.tabSwitch button.activeTab {
+  background: #4b0082;
+  color: white;
+  border-color: #4b0082;
+}
+
+.switchText {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #555;
+}
+
+.switchText span {
+  color: #4b0082;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.switchText span:hover {
+  text-decoration: underline;
+}
+.fullWrapper {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 12vh;
+}
+.registerWrapper {
+  display: flex;
+  justify-content: center;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.leftSection {
+  flex: 1;
+  background: #4b0082;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  width: 55%;
+}
+
+.leftSection .logo {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.imagePlaceholder img {
+  width: 60%;
+  height: 60%;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.leftSection h3 {
+  font-weight: 600;
+  margin: 10px 0;
+}
+
+.leftSection p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.rightSection {
+  flex: 1;
+  padding: 40px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.form label {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form label span {
+  color: red;
+}
+
+.form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.errorText {
+  color: red;
+  font-size: 12px;
+}
+
+.registerBtn {
+  background: #4b0082;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  width: 40%;
+}
+
+.registerBtn:hover {
+  background: #3a006b;
+}
+
+small {
+  display: block;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.rightSection,
+h2 {
+  margin-bottom: 20px;
+}

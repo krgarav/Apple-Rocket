@@ -1,0 +1,104 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 50%; 
+  transform: translateX(-50%); 
+  width: 95%;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  border-radius: 30px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+  cursor: pointer;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.brandName {
+  font-weight: bold;
+  margin-left: 10px;
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.navLinks {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.navLinks li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.navLinks li a:hover {
+  color: #6a1b9a;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 16px;
+}
+
+.loginBtn,
+.signupBtn {
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.loginBtn {
+  background: transparent;
+  color: #6a1b9a;
+  border: 2px solid #6a1b9a;
+}
+
+.signupBtn {
+  background: #6a1b9a;
+  color: white;
+  border: 2px solid transparent;
+}
+
+.loginBtn:hover {
+  background: #6a1b9a;
+  color: white;
+}
+
+.signupBtn:hover {
+  background: #4a148c;
+}
+
+.active {
+  box-shadow: 0 0 0 2px rgba(106, 27, 154, 0.4);
+  transform: scale(1.03);
+}
+
+.loginBtn.active,
+.signupBtn.active {
+  transition: all 0.2s ease-in-out;
+}
