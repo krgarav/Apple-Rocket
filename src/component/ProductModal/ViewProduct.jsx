@@ -3,7 +3,7 @@ import styles from "./ViewProduct.module.css";
 
 export default function ViewProduct({ product }) {
   const [isLoading, setIsLoading] = useState(true);
-
+console.log(product)
   useEffect(() => {
     const img = new Image();
     img.src = product.image;
@@ -31,7 +31,7 @@ export default function ViewProduct({ product }) {
       <p className={styles.description}>{product.description}</p>
 
       <div className={styles.meta}>
-        <span className={styles.price}>💰 ${product.price}</span>
+        <span className={styles.price}>💰 ₹{product.price}</span>
         <span className={styles.rating}>
           ⭐ {product?.rating?.rate || 0} ({product?.rating?.count || 0}
           reviews)
